@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "heading": "## Robot-specific guidance",
+  "required_paths": [
+    "src/robot_main_5_sensors.ino",
+    "src/control_logic.h",
+    "src/line_pid.h",
+    "tests/control_logic_test.cpp",
+    "tests/line_pid_test.cpp",
+    ".github/workflows/robot-checks.yml"
+  ]
+}
