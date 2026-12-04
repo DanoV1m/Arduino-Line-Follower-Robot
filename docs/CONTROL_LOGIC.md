@@ -8,6 +8,8 @@ g++ -std=c++11 -Wall -Wextra -Werror tests/control_logic_test.cpp -o /tmp/robot-
 /tmp/robot-test
 ```
 
+The same test also includes the unchanged Arduino sketch with mock pin I/O. It checks startup, all 32 active-low sensor patterns, left/right motor direction and PWM, and transitions from motion to lost or ambiguous readings. All-black remains a straight-through intersection policy. These assertions check commands issued by the code; they do not measure motor power, braking, or physical track behavior.
+
 PID is implemented as an optional experimental mode. Validate wiring and motor polarity with wheels lifted and measure repeated runs before enabling new control modes. Physical behavior is not yet verified.
 
 ## Experimental PID mode
